@@ -4,7 +4,7 @@
 
 Summary:	Game Music Emulators library
 Name:		game-music-emu
-Version:	0.6.4
+Version:	0.6.5
 Release:	1
 License:	LGPLv2+
 Group:		Sound
