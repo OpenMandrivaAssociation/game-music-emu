@@ -4,12 +4,12 @@
 
 Summary:	Game Music Emulators library
 Name:		game-music-emu
-Version:		0.6.5
+Version:		0.6.6
 Release:		1
 License:	LGPLv2+
 Group:	Sound
 Url:		https://github.com/libgme/game-music-emu/
-Source0:	https://github.com/libgme/game-music-emu/archive/%{version}/%{name}-%{version}.tar.gz
+Source0:	https://github.com/libgme/game-music-emu/archive/refs/tags/%{version}.tar.gz#/%{name}-%{version}.tar.gz
 BuildRequires:		cmake
 BuildRequires:		make
 
@@ -36,8 +36,8 @@ This package contains the main library for %{name}.
 %package -n %{devname}
 Summary:	Game Music Emulators development library
 Group:		Development/C++
-Requires:	%{libname} = %{version}-%{release}
-Provides:	libgme-devel = %{version}-%{release}
+Requires:	%{libname} = %{EVRD}
+Provides:	libgme-devel = %{EVRD}
 
 %description -n %{devname}
 This is a collection of video game music file emulators that supports a
